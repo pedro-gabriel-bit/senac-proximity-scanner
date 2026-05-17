@@ -1,12 +1,11 @@
-# SENAC - PROXIMITY SCANNER [KERNEL_MODULE]
+# SENAC LAPA TITO - PROXIMITY SCANNER
 
-Este repositório contém o projeto de Scanner de Proximidade desenvolvido para a atividade prática do SENAC.
-Internamente, este sistema é identificado como o **KERNEL_SECURITY_MODULE_V1**.
+Este repositório contém o projeto de Scanner de Proximidade desenvolvido para a atividade prática do curso tecnico para a internet.
 
 ## ⚙️ Objetivo
 Desenvolver um hardware capaz de monitorar presença e emitir alertas dinâmicos baseados em distância, utilizando sensores ultrassônicos e microcontrolador Arduino.
 
-## 🛠️ Hardware (Kernel Specs)
+## 🛠️ Hardware
 - **Microcontrolador**: Arduino Uno (Atmega328P)
 - **Sensor Sonar**: HC-SR04
 - **Alerta Visual**: LED Vermelho
@@ -23,7 +22,7 @@ Desenvolver um hardware capaz de monitorar presença e emitir alertas dinâmicos
 ## 🚀 Como Executar
 1. Carregue o arquivo `arduino_scanner.ino` via Arduino IDE.
 2. Certifique-se de que o GND e o 5V do sensor estão em barramento comum.
-3. O sistema entrará em modo **KERNEL_IDLE** até detectar um objeto a menos de 100cm.
+3. O sistema entrará em modo **SCANNER** até detectar um objeto a menos de 100cm.
 
 ---
-*Projeto desenvolvido como parte curricular do curso SENAC.*
+*Projeto desenvolvido como parte curricular do curso tecnico.*
