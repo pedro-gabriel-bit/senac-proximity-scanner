@@ -1,5 +1,4 @@
-// SENAC - PROXIMITY_SCANNER
-// KERNEL_CORE_SYSTEM_MODULE
+// SENAC LAPA TITO- PROXIMITY_SCANNER
 
 const int TRIG = 7;
 const int ECHO = 6;
@@ -25,7 +24,7 @@ void loop() {
   long duracao = pulseIn(ECHO, HIGH);
   int distancia = duracao * 0.034 / 2;
 
-  // Lógica de Alerta Industrial
+  // Lógica de Alerta
   if (distancia > 2 && distancia < 100) {
     int delay_dinamico = map(distancia, 2, 100, 50, 800);
 
